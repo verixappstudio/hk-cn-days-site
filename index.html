@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>中港税务天数 · 本地行程天数账本</title>
+  <meta name="description" content="本地记录内地停留与香港离港天数，按常见 183 天口径估算。数据默认只存在你的手机里。" />
+  <style>
+    :root {
+      --bg: #f2f2f7;
+      --card: #ffffff;
+      --text: #111113;
+      --muted: #8e8e93;
+      --primary: #007aff;
+      --line: rgba(60, 60, 67, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 20px 18px 56px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; margin-bottom: 28px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+    .logo {
+      width: 40px; height: 40px; border-radius: 12px;
+      background: linear-gradient(135deg, #007aff, #5856d6);
+      display: grid; place-items: center; color: #fff; font-size: 18px;
+    }
+    .nav a { color: var(--muted); margin-left: 14px; font-size: 14px; font-weight: 600; }
+    .hero {
+      display: grid; grid-template-columns: 1.15fr .85fr; gap: 24px; align-items: center;
+      margin-bottom: 36px;
+    }
+    @media (max-width: 800px) {
+      .hero { grid-template-columns: 1fr; }
+      .nav { display: none; }
+    }
+    h1 {
+      font-size: clamp(1.7rem, 4vw, 2.35rem);
+      line-height: 1.2; margin: 0 0 12px; letter-spacing: -0.02em;
+    }
+    .lead { color: var(--muted); font-size: 1.02rem; margin-bottom: 20px; }
+    .cta {
+      display: inline-flex; align-items: center;
+      background: var(--primary); color: #fff; font-weight: 700;
+      border-radius: 12px; padding: 12px 18px; font-size: 15px;
+    }
+    .cta.secondary {
+      background: var(--card); color: var(--text);
+      border: 0.5px solid var(--line); margin-left: 8px;
+    }
+    .badge {
+      display: inline-block; font-size: 12px; font-weight: 700;
+      padding: 4px 10px; border-radius: 99px; margin-bottom: 12px;
+      background: rgba(0,122,255,.1); color: var(--primary);
+    }
+    .phone {
+      background: var(--card);
+      border: 0.5px solid var(--line);
+      border-radius: 24px; padding: 18px; min-height: 300px;
+      box-shadow: 0 12px 40px rgba(0,0,0,.06);
+    }
+    .stat {
+      background: var(--bg); border-radius: 14px; padding: 14px; margin-bottom: 10px;
+    }
+    .stat strong { font-size: 1.7rem; display: block; letter-spacing: -0.02em; }
+    .grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+      margin: 14px 0 32px;
+    }
+    @media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      background: var(--card);
+      border: 0.5px solid var(--line);
+      border-radius: 16px; padding: 16px;
+    }
+    .card h3 { margin: 0 0 6px; font-size: 1.02rem; }
+    .card p { margin: 0; color: var(--muted); font-size: .92rem; }
+    .section-title { font-size: 1.25rem; margin: 0 0 12px; }
+    .muted { color: var(--muted); font-size: .9rem; }
+    footer {
+      margin-top: 36px; padding-top: 16px; border-top: 0.5px solid var(--line);
+      color: var(--muted); font-size: .88rem;
+      display: flex; flex-wrap: wrap; gap: 12px 18px; justify-content: space-between;
+    }
+    .disclaimer {
+      margin-top: 24px; padding: 14px 16px; border-radius: 14px;
+      background: var(--card); border: 0.5px solid var(--line);
+      color: var(--muted); font-size: .88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">日</div>
+        <span>中港税务天数</span>
+      </div>
+      <nav class="nav">
+        <a href="#features">功能</a>
+        <a href="#pro">专业版</a>
+        <a href="privacy-policy.html">隐私政策</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="badge">本地优先 · 无需注册 · V2.5</div>
+        <h1>把跨境行程，收成一本说得清的天数账本</h1>
+        <p class="lead">
+          手动记录在内地、在香港或离港的日期，按常见 183 天口径估算停留进度，
+          并提供香港离港天数参考。数据默认只存在你的手机里。
+        </p>
+        <div>
+          <a class="cta" href="#" id="btnStore">在 Google Play 下载</a>
+          <a class="cta secondary" href="privacy-policy.html">隐私政策</a>
+        </div>
+        <p class="muted" style="margin-top:12px;">上架后请将下载按钮替换为真实 Play 商品链接。</p>
+      </div>
+      <div class="phone">
+        <div class="stat">
+          <span class="muted">年度计税停留（示意）</span>
+          <strong>100 / 183</strong>
+        </div>
+        <div class="stat">
+          <span class="muted">本地记录 · 可选导出对账</span>
+          <strong style="font-size:1.05rem;">满 24 小时口径说明内置</strong>
+        </div>
+        <div class="stat">
+          <span class="muted">支持</span>
+          <strong style="font-size:1.02rem;">简体 / 繁體 · 浅色 / 深色 · 新手引导</strong>
+        </div>
+      </div>
+    </section>
+
+    <h2 class="section-title" id="features">核心能力</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>手动可控</h3>
+        <p>每一段日期由你确认后写入，避免半自动定位漏记或漂记。</p>
+      </div>
+      <div class="card">
+        <h3>口径可核对</h3>
+        <p>围绕常见「满 24 小时计入」思路展示进度，并附规则说明入口。</p>
+      </div>
+      <div class="card">
+        <h3>隐私默认本地</h3>
+        <p>行程明细默认保存在设备本地，不强制账号，也不以行程做广告画像。</p>
+      </div>
+    </div>
+
+    <h2 class="section-title" id="pro">免费与专业版</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>免费版</h3>
+        <p>记录行程、年度进度与图表、引导、繁简与主题切换。</p>
+      </div>
+      <div class="card">
+        <h3>专业版（一次性买断）</h3>
+        <p>导出 CSV 对账单；Google Play 支付，支持恢复购买。</p>
+      </div>
+      <div class="card">
+        <h3>邀请码</h3>
+        <p>可在应用内输入邀请码免费解锁专业版（本地校验）。</p>
+      </div>
+    </div>
+
+    <div class="disclaimer">
+      <strong>免责声明：</strong>本工具仅供个人记录与参考，不构成法律、税务或入境建议。
+      实际认定以税务机关及入境事务处等官方判断为准。
+    </div>
+
+    <footer>
+      <div>© 2026 中港税务天数</div>
+      <div>
+        <a href="privacy-policy.html">隐私政策</a>
+        ·
+        <a href="play-store-listing.txt">商店文案</a>
+      </div>
+    </footer>
+  </div>
+  <script>
+    document.getElementById('btnStore').addEventListener('click', function (e) {
+      e.preventDefault();
+      alert('请将此按钮替换为 Google Play 商品页链接。');
+    });
+  </script>
+</body>
+</html>
